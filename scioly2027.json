@@ -1,0 +1,429 @@
+{
+  "divisions": {
+    "Division_A": { "label": "Division A (Elementary — 2026–2027 FESO Rules)", "eventCount": 17 },
+    "Division_B": { "label": "Division B (Middle School — 2026–2027 National Rules)", "eventCount": 26 }
+  },
+  "teams": [
+    {
+      "id": "DIVA-T1",
+      "name": "Division A — Team 1",
+      "division": "Division_A",
+      "captain": "Koen Moss",
+      "students": [
+        { "name": "Koen Moss", "grade": 5, "isCaptain": true, "events": ["A06", "A07", "A15"], "tiers": { "A06": "Tier II Regional Ready", "A07": "Tier II Regional Ready", "A15": "Tier I Certified" } }
+      ]
+    },
+    {
+      "id": "DIVA-T2",
+      "name": "Division A — Team 2",
+      "division": "Division_A",
+      "captain": "Santino Di Girolamo",
+      "students": [
+        { "name": "Santino Di Girolamo", "grade": 5, "isCaptain": true, "events": ["A01", "A08", "A12"], "tiers": { "A01": "Tier II Regional Ready", "A08": "Tier I Certified", "A12": "Tier II Regional Ready" } }
+      ]
+    },
+    {
+      "id": "DIVA-T3",
+      "name": "Division A — Team 3",
+      "division": "Division_A",
+      "captain": "Kyle Ip",
+      "students": [
+        { "name": "Kyle Ip", "grade": 5, "isCaptain": true, "events": ["A02", "A09", "A11"], "tiers": { "A02": "Tier I Certified", "A09": "Tier II Regional Ready", "A11": "Tier II Regional Ready" } }
+      ]
+    },
+    {
+      "id": "DIVA-T4",
+      "name": "Division A — Team 4",
+      "division": "Division_A",
+      "captain": "Gabriel Senat",
+      "students": [
+        { "name": "Gabriel Senat", "grade": 4, "isCaptain": true, "events": ["A04", "A10", "A13"], "tiers": { "A04": "Tier I Certified", "A10": "Tier I Certified", "A13": "Tier II Regional Ready" } }
+      ]
+    },
+    {
+      "id": "DIVA-T5",
+      "name": "Division A — Team 5",
+      "division": "Division_A",
+      "captain": "Eva Shyju",
+      "students": [
+        { "name": "Eva Shyju", "grade": 5, "isCaptain": true, "events": ["A03", "A05", "A14"], "tiers": { "A03": "Tier II Regional Ready", "A05": "Tier II Regional Ready", "A14": "Tier I Certified" } }
+      ]
+    },
+    {
+      "id": "DIVA-APEX",
+      "name": "Division A — APEX",
+      "division": "Division_A",
+      "captain": "Issac Destin",
+      "students": [
+        { "name": "Issac Destin", "grade": 5, "isCaptain": true, "events": ["A05", "A15", "A16", "A17"], "tiers": { "A05": "Tier III State Contender", "A15": "Tier II Regional Ready", "A16": "Tier II Regional Ready", "A17": "Tier I Certified" } }
+      ]
+    },
+    {
+      "id": "DIVB-T1",
+      "name": "Division B — Team 1 (Tiramisu)",
+      "division": "Division_B",
+      "captain": "Jennifer Arcia-Hulett",
+      "students": [
+        { "name": "Jennifer Arcia-Hulett", "grade": 8, "isCaptain": true, "events": ["B02", "B05", "B23"], "tiers": { "B02": "Tier III State Contender", "B05": "Tier II Regional Ready", "B23": "Tier II Regional Ready" } }
+      ]
+    },
+    {
+      "id": "DIVB-T2",
+      "name": "Division B — Team 2",
+      "division": "Division_B",
+      "captain": "Federico Canu",
+      "students": [
+        { "name": "Federico Canu", "grade": 8, "isCaptain": true, "events": ["B04", "B13", "B19"], "tiers": { "B04": "Tier II Regional Ready", "B13": "Tier III State Contender", "B19": "Tier II Regional Ready" } }
+      ]
+    },
+    {
+      "id": "DIVB-T3",
+      "name": "Division B — Team 3",
+      "division": "Division_B",
+      "captain": "Bonnie Shum Wu",
+      "students": [
+        { "name": "Bonnie Shum Wu", "grade": 7, "isCaptain": true, "events": ["B01", "B07", "B12"], "tiers": { "B01": "Tier II Regional Ready", "B07": "Tier II Regional Ready", "B12": "Tier I Certified" } }
+      ]
+    },
+    {
+      "id": "DIVB-T4",
+      "name": "Division B — Team 4",
+      "division": "Division_B",
+      "captain": "Sophia Gerbasi",
+      "students": [
+        { "name": "Sophia Gerbasi", "grade": 8, "isCaptain": true, "events": ["B06", "B08", "B17"], "tiers": { "B06": "Tier III State Contender", "B08": "Tier II Regional Ready", "B17": "Tier II Regional Ready" } }
+      ]
+    },
+    {
+      "id": "DIVB-T5",
+      "name": "Division B — Team 5",
+      "division": "Division_B",
+      "captain": "Team 5 Lead",
+      "students": [
+        { "name": "Team 5 Lead", "grade": 7, "isCaptain": true, "events": ["B10", "B14", "B20"], "tiers": { "B10": "Tier I Certified", "B14": "Tier II Regional Ready", "B20": "Tier I Certified" } }
+      ]
+    },
+    {
+      "id": "DIVB-T6",
+      "name": "Division B — Team 6",
+      "division": "Division_B",
+      "captain": "Team 6 Lead",
+      "students": [
+        { "name": "Team 6 Lead", "grade": 6, "isCaptain": true, "events": ["B11", "B18", "B22"], "tiers": { "B11": "Tier I Certified", "B18": "Tier II Regional Ready", "B22": "Tier I Certified" } }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "A01", "division": "Division_A", "title": "Aerodynamics", "category": "Technology & Engineering",
+      "rules2027": { "impound": false, "eyeProtection": "None", "calculator": "None", "notesAllowed": "Design Log required", "timing": "20:00 On-Site Build + Testing", "tiebreaker": "Best Part 1 aloft time" },
+      "khanAcademy": [{ "topic": "Physics: Forces & Motion", "url": "https://www.khanacademy.org/science/physics/forces-newtons-laws" }],
+      "tiers": { "Tier I": ["Fold standard dart and glider wings cleanly", "Call 3-2-1 Launch before every throw"], "Tier II": ["Tune center of gravity with 2 paper clips", "Separate Part 1 duration vs Part 2 target folds"], "Tier III": ["Maximize indoor thermal loft over 8+ seconds", "Hit center target ring consistently"] },
+      "hotDrills": [{ "question": "Your Part 1 plane stalls upward and dives nose-first after 2 seconds. Where should you move a paper clip?", "solution": "Move the paper clip slightly forward toward the nose to shift the center of gravity forward and stabilize pitch." }]
+    },
+    {
+      "id": "A02", "division": "Division_A", "title": "A Matter of Matter", "category": "Physical Science & Chemistry",
+      "rules2027": { "impound": false, "eyeProtection": "Category B", "calculator": "None", "notesAllowed": "None", "timing": "50:00 Station Exam", "tiebreaker": "Preselected tiebreaker questions" },
+      "khanAcademy": [{ "topic": "Chemistry: States of Matter", "url": "https://www.khanacademy.org/science/chemistry/states-of-matter-and-intermolecular-forces" }],
+      "tiers": { "Tier I": ["Classify solids, liquids, gases, and phase changes", "Read triple-beam balances and graduated cylinders"], "Tier II": ["Distinguish physical vs chemical changes", "Calculate density (D = m/V)"], "Tier III": ["Solve buoyancy and multi-layer liquid density problems", "Analyze heating curve phase plateaus"] },
+      "hotDrills": [{ "question": "A block has mass 45 g and displaces water from 20 mL to 35 mL. Will it sink or float in pure water?", "solution": "Volume = 35 - 20 = 15 mL. Density = 45 / 15 = 3.0 g/mL. Since 3.0 > 1.0 g/mL, it sinks." }]
+    },
+    {
+      "id": "A03", "division": "Division_A", "title": "Chew the Fat", "category": "Life Science",
+      "rules2027": { "impound": false, "eyeProtection": "None", "calculator": "None", "notesAllowed": "None", "timing": "50:00 Station Exam", "tiebreaker": "Preselected questions" },
+      "khanAcademy": [{ "topic": "Biology: Human Digestive System", "url": "https://www.khanacademy.org/science/high-school-biology/hs-human-body-systems" }],
+      "tiers": { "Tier I": ["Identify teeth types and digestive tract organs", "Read basic Nutrition Facts labels"], "Tier II": ["Match digestive enzymes to substrates", "Compare saturated vs unsaturated fats"], "Tier III": ["Trace nutrient absorption in small intestine villi", "Diagnose nutrient deficiency scenarios"] },
+      "hotDrills": [{ "question": "Where does chemical digestion of carbohydrates begin, and which enzyme starts it?", "solution": "In the mouth, catalyzed by salivary amylase." }]
+    },
+    {
+      "id": "A04", "division": "Division_A", "title": "Crave the Wave", "category": "Physical Science & Chemistry",
+      "rules2027": { "impound": false, "eyeProtection": "None", "calculator": "Class II", "notesAllowed": "1 Sheet (8.5x11 both sides)", "timing": "50:00 Exam", "tiebreaker": "Preselected questions" },
+      "khanAcademy": [{ "topic": "Physics: Waves & Sound", "url": "https://www.khanacademy.org/science/physics/mechanical-waves-and-sound" }],
+      "tiers": { "Tier I": ["Label crest, trough, wavelength, and amplitude", "Order the electromagnetic spectrum"], "Tier II": ["Use v = f * wavelength", "Compare reflection, refraction, and diffraction"], "Tier III": ["Analyze standing wave harmonics and Snell's law concepts", "Interpret oscilloscope wave traces"] },
+      "hotDrills": [{ "question": "A wave has a frequency of 50 Hz and a wavelength of 4 meters. What is its speed?", "solution": "v = f * wavelength = 50 Hz * 4 m = 200 m/s." }]
+    },
+    {
+      "id": "A05", "division": "Division_A", "title": "Crimebusters (Div A)", "category": "Physical Science & Chemistry",
+      "rules2027": { "impound": false, "eyeProtection": "Category C (Mandatory)", "calculator": "None", "notesAllowed": "None", "timing": "50:00 Lab Practical", "tiebreaker": "Qualitative analysis score" },
+      "khanAcademy": [{ "topic": "Chemistry: Chemical Reactions", "url": "https://www.khanacademy.org/science/chemistry/chemical-reactions-stoichiome" }],
+      "tiers": { "Tier I": ["Wear Category C splash goggles and tied-back hair", "Test powders with water, vinegar, and iodine"], "Tier II": ["Identify fingerprint loops, whorls, and arches", "Calculate paper chromatography Rf values"], "Tier III": ["Solve 3-powder unknown mixtures cleanly", "Write evidence-backed suspect narratives"] },
+      "hotDrills": [{ "question": "An unknown white powder fizzes with vinegar and turns dark blue-black with iodine. What two substances are in the mixture?", "solution": "Baking soda (fizzes with acid/vinegar) and cornstarch or flour (turns blue-black with iodine)." }]
+    },
+    {
+      "id": "A06", "division": "Division_A", "title": "Deep Blue Sea", "category": "Life Science",
+      "rules2027": { "impound": false, "eyeProtection": "None", "calculator": "None", "notesAllowed": "1 Binder", "timing": "50:00 Station Rotation", "tiebreaker": "Preselected questions" },
+      "khanAcademy": [{ "topic": "Biology: Ecology & Freshwater Ecosystems", "url": "https://www.khanacademy.org/science/biology/ecology" }],
+      "tiers": { "Tier I": ["Identify Florida freshwater fish, plants, and macroinvertebrates", "Build a tabbed 1-inch binder"], "Tier II": ["Classify pollution tolerance levels of indicator species", "Map wetland food webs"], "Tier III": ["Analyze dissolved oxygen and eutrophication data", "Identify invasive Florida aquatic species"] },
+      "hotDrills": [{ "question": "Why does an abundance of stonefly and mayfly nymphs indicate healthy freshwater?", "solution": "Both are pollution-intolerant macroinvertebrates that require high dissolved oxygen and clean water." }]
+    },
+    {
+      "id": "A07", "division": "Division_A", "title": "Fast Facts", "category": "Inquiry & Nature of Science",
+      "rules2027": { "impound": false, "eyeProtection": "None", "calculator": "None", "notesAllowed": "None", "timing": "3 Rounds x 06:00 Grid", "tiebreaker": "Highest single-round score" },
+      "khanAcademy": [{ "topic": "Science & Engineering Vocabulary", "url": "https://www.khanacademy.org/science" }],
+      "tiers": { "Tier I": ["Fill 5x5 grid with valid science terms matching row category + column letter", "Verify spelling accuracy"], "Tier II": ["Complete 20+ cells in under 06:00", "Split categories by partner specialty"], "Tier III": ["Score 200+ points per round using n^2 row/column bonuses", "Zero blank cells on hard letters (Q, X, Z)"] },
+      "hotDrills": [{ "question": "In one round, you get 5 correct answers in all 5 rows and all 5 columns (25/25). What is your exact score?", "solution": "5 rows * 5^2 (25) + 5 columns * 5^2 (25) = 125 + 125 = 250 points." }]
+    },
+    {
+      "id": "A08", "division": "Division_A", "title": "Metric Mastery", "category": "Inquiry & Nature of Science",
+      "rules2027": { "impound": false, "eyeProtection": "None", "calculator": "None", "notesAllowed": "None", "timing": "50:00 Estimation & Lab", "tiebreaker": "Measurement accuracy score" },
+      "khanAcademy": [{ "topic": "Math: Metric Units & Conversions", "url": "https://www.khanacademy.org/math/cc-fifth-grade-math/imp-measurement-and-data-3" }],
+      "tiers": { "Tier I": ["Memorize King Henry Died By Drinking Chocolate Milk prefixes", "Use personal body benchmarks (finger width = 1 cm)"], "Tier II": ["Estimate mass (g), length (cm), and volume (mL) within 10%", "Measure with calipers and balances"], "Tier III": ["Convert multi-step metric area and volume units (cm^3 to L)", "Achieve under 3% estimation error"] },
+      "hotDrills": [{ "question": "Convert 0.045 kilograms into milligrams.", "solution": "0.045 kg * 1,000 = 45 g; 45 g * 1,000 = 45,000 mg." }]
+    },
+    {
+      "id": "A09", "division": "Division_A", "title": "Mission Possible", "category": "Technology & Engineering",
+      "rules2027": { "impound": true, "eyeProtection": "Category B", "calculator": "None", "notesAllowed": "ASL (Action Sequence List)", "timing": "03:00 Run Window", "tiebreaker": "Closest to target time" },
+      "khanAcademy": [{ "topic": "Physics: Simple Machines & Energy", "url": "https://www.khanacademy.org/science/physics/work-and-energy" }],
+      "tiers": { "Tier I": ["Identify all 6 simple machines", "Submit an accurate Action Sequence List (ASL)"], "Tier II": ["Chain 4+ energy transfers without touching the device", "Calibrate timing delay steps"], "Tier III": ["Hit target time within 1.0 second", "Zero reset touches across full competition run"] },
+      "hotDrills": [{ "question": "What happens if a competitor touches the Mission Possible device to restart a stalled marble?", "solution": "A touch penalty is assessed per the FESO rubric, reducing the final run score." }]
+    },
+    {
+      "id": "A10", "division": "Division_A", "title": "Mystery Packaging", "category": "Technology & Engineering",
+      "rules2027": { "impound": false, "eyeProtection": "Category B", "calculator": "None", "notesAllowed": "None", "timing": "25:00 On-Site Build", "tiebreaker": "Lightest package mass" },
+      "khanAcademy": [{ "topic": "Physics: Impulse & Momentum", "url": "https://www.khanacademy.org/science/physics/linear-momentum" }],
+      "tiers": { "Tier I": ["Build protective cradle using only provided materials", "Ensure easy payload extraction"], "Tier II": ["Maximize crumple zone deceleration distance", "Minimize tape and material mass"], "Tier III": ["Survive maximum drop height with an unbroken payload", "Sub-30 second judge inspection removal"] },
+      "hotDrills": [{ "question": "Why does increasing the stopping time of a falling egg reduce the force on its shell?", "solution": "By the impulse-momentum theorem (F * t = m * delta_v), increasing impact time t decreases the peak impact force F." }]
+    },
+    {
+      "id": "A11", "division": "Division_A", "title": "ProGamers", "category": "Technology & Engineering",
+      "rules2027": { "impound": false, "eyeProtection": "None", "calculator": "None", "notesAllowed": "None", "timing": "50:00 Scratch Coding Challenge", "tiebreaker": "Code efficiency & rubric score" },
+      "khanAcademy": [{ "topic": "Computing: Intro to Algorithms", "url": "https://www.khanacademy.org/computing/computer-science/algorithms" }],
+      "tiers": { "Tier I": ["Use loops, conditionals (if/else), and events in Scratch", "Control sprite coordinates (x, y)"], "Tier II": ["Create score variables, timers, and broadcast messages", "Debug collision detection"], "Tier III": ["Build multi-level games with clones and custom blocks", "Optimize clean, bug-free logic under 45 minutes"] },
+      "hotDrills": [{ "question": "A sprite starts at (0, 0), moves 50 steps right, and 30 steps down. What are its new (x, y) coordinates?", "solution": "(50, -30)." }]
+    },
+    {
+      "id": "A12", "division": "Division_A", "title": "Rock Hound", "category": "Earth & Space Science",
+      "rules2027": { "impound": false, "eyeProtection": "None", "calculator": "None", "notesAllowed": "1 Binder", "timing": "50:00 Station Exam", "tiebreaker": "Preselected stations" },
+      "khanAcademy": [{ "topic": "Earth Science: Rocks & Minerals", "url": "https://www.khanacademy.org/science/cosmology-and-astronomy/earth-history-topic" }],
+      "tiers": { "Tier I": ["Classify igneous, sedimentary, and metamorphic rocks", "Use Mohs Hardness Scale (1–10)"], "Tier II": ["Identify streak, luster, cleavage vs fracture", "Trace the rock cycle"], "Tier III": ["Identify official FESO specimens on sight without binder lookup", "Determine cooling rates from crystal grain size"] },
+      "hotDrills": [{ "question": "A mineral scratches a copper penny (3.5) and a glass plate (5.5), but is scratched by quartz (7). Estimate its Mohs hardness.", "solution": "Between 5.5 and 7 (typically 6, such as orthoclase feldspar)." }]
+    },
+    {
+      "id": "A13", "division": "Division_A", "title": "Tennis Ball Catapult", "category": "Technology & Engineering",
+      "rules2027": { "impound": true, "eyeProtection": "Category B", "calculator": "None", "notesAllowed": "Practice Log", "timing": "05:00 Launch Window", "tiebreaker": "Closest single shot to target" },
+      "khanAcademy": [{ "topic": "Physics: Projectile Motion", "url": "https://www.khanacademy.org/science/physics/two-dimensional-motion" }],
+      "tiers": { "Tier I": ["Verify device fits inside dimension box", "Log 20+ practice shots at varied distances"], "Tier II": ["Calibrate launch angle and pullback stops", "Hit targets between 2 m and 8 m"], "Tier III": ["Achieve under 15 cm radial error on two consecutive targets", "Adjust rapidly for indoor ceiling height"] },
+      "hotDrills": [{ "question": "If your catapult consistently lands 50 cm short of a 5-meter target at a 45-degree launch angle, how should you adjust?", "solution": "Increase launch tension/pullback distance slightly while keeping the 45-degree angle fixed." }]
+    },
+    {
+      "id": "A14", "division": "Division_A", "title": "Weather Permitting", "category": "Earth & Space Science",
+      "rules2027": { "impound": false, "eyeProtection": "None", "calculator": "None", "notesAllowed": "1 Binder", "timing": "50:00 Exam", "tiebreaker": "Preselected questions" },
+      "khanAcademy": [{ "topic": "Earth Science: Weather & Climate", "url": "https://www.khanacademy.org/science/middle-school-earth-and-space-science" }],
+      "tiers": { "Tier I": ["Identify cloud types (cumulus, stratus, cirrus, cumulonimbus)", "Match weather instruments (barometer, anemometer)"], "Tier II": ["Read surface weather station models and cold/warm fronts", "Explain sea breezes and water cycle"], "Tier III": ["Predict 24-hour weather shifts from isobar maps", "Analyze hurricane Saffir-Simpson categories"] },
+      "hotDrills": [{ "question": "A barometer drops rapidly and tall cumulonimbus clouds approach. What weather is imminent?", "solution": "A fast-moving cold front bringing thunderstorms, gusty winds, and heavy rain." }]
+    },
+    {
+      "id": "A15", "division": "Division_A", "title": "Write It, Do It (Div A)", "category": "Inquiry & Nature of Science",
+      "rules2027": { "impound": false, "eyeProtection": "None", "calculator": "None", "notesAllowed": "None (Blank paper & pen provided)", "timing": "20:00 Writer / 20:00 Doer", "tiebreaker": "Shortest Doer construction time" },
+      "youtubePlaylistId": "PLGhVycLmAwsN0hgDd22jBBiTVwsVHQIw_",
+      "episodes": [
+        { "title": "1.1 Introduction & Basic Rules", "timestamp": "0:00" },
+        { "title": "1.2 General Strategies", "timestamp": "4:15" }
+      ],
+      "khanAcademy": [{ "topic": "Geometry: 3D Shapes & Spatial Reasoning", "url": "https://www.khanacademy.org/math/basic-geo/basic-geometry-shapes" }],
+      "tiers": { "Tier I": ["Define standard part naming conventions", "Eliminate all diagrams and arrows"], "Tier II": ["Use clock-face orientation and cardinal axes", "Complete 15-piece builds under 20:00"], "Tier III": ["Master asymmetric multi-plane assemblies", "Sub-10:00 Doer execution with zero connection errors"] },
+      "hotDrills": [{ "question": "A model has three red rods joined at a central yellow hub at 120-degree angles flat on the table, plus one blue rod pointing straight up. Write 3 symbol-free instructions.", "solution": "1. Place the yellow hub flat on the table with one socket at 12 o'clock. 2. Insert the three red rods horizontally at 12 o'clock, 4 o'clock, and 8 o'clock. 3. Insert the blue rod vertically into the top center socket." }]
+    },
+    {
+      "id": "A16", "division": "Division_A", "title": "Special Event: Shelby Jacobs Rocketry", "category": "Technology & Engineering",
+      "rules2027": { "impound": true, "eyeProtection": "Category B", "calculator": "None", "notesAllowed": "None", "timing": "05:00 Launch", "tiebreaker": "Longest aloft duration" },
+      "khanAcademy": [{ "topic": "Physics: Newton's Third Law & Thrust", "url": "https://www.khanacademy.org/science/physics/forces-newtons-laws" }],
+      "tiers": { "Tier I": ["Construct symmetric fins and nose cone on 2L bottle", "Verify pressure vessel safety"], "Tier II": ["Optimize water-to-air ratio (approx. 1/3 water)", "Pack parachute recovery system cleanly"], "Tier III": ["Achieve clean apogee parachute deployment", "Maximize aloft duration above 15 seconds"] },
+      "hotDrills": [{ "question": "Why does filling a water bottle rocket 100% with water cause a poor launch?", "solution": "Water is incompressible; without compressed air volume to expand and push the water out, there is almost no sustained thrust." }]
+    },
+    {
+      "id": "A17", "division": "Division_A", "title": "Special Event: Professor Jensen's Potions", "category": "Physical Science & Chemistry",
+      "rules2027": { "impound": false, "eyeProtection": "Category C", "calculator": "None", "notesAllowed": "None", "timing": "50:00 Lab Practical", "tiebreaker": "Lab accuracy score" },
+      "khanAcademy": [{ "topic": "Chemistry: Acids, Bases & pH", "url": "https://www.khanacademy.org/science/chemistry/acids-and-bases-topic" }],
+      "tiers": { "Tier I": ["Read pH indicator strips and cabbage juice colors", "Follow safe pipetting and mixing procedures"], "Tier II": ["Predict endothermic vs exothermic temperature changes", "Measure precise mL volumes"], "Tier III": ["Execute timed color-change clock reactions", "Explain reaction rate factors (temperature, concentration)"] },
+      "hotDrills": [{ "question": "Red cabbage indicator turns bright pink in Solution X and green in Solution Y. Classify both solutions.", "solution": "Solution X is acidic (low pH), and Solution Y is basic/alkaline (high pH)." }]
+    },
+    {
+      "id": "B01", "division": "Division_B", "title": "Anatomy & Physiology", "category": "Life, Personal & Social Science",
+      "rules2027": { "impound": false, "eyeProtection": "None", "calculator": "Class II", "notesAllowed": "1 Sheet (8.5x11 both sides)", "timing": "50:00 Exam", "tiebreaker": "Preselected questions" },
+      "khanAcademy": [{ "topic": "Biology: Respiratory, Digestive & Immune Systems", "url": "https://www.khanacademy.org/science/high-school-biology/hs-human-body-systems" }],
+      "tiers": { "Tier I": ["Master Respiratory, Digestive, and Immune organ anatomy", "Label lung volumes on a spirogram"], "Tier II": ["Trace innate vs adaptive immune responses and T/B cells", "Map digestive enzymes and absorption"], "Tier III": ["Diagnose State/National diseases (Crohn's, celiac, SCID, lupus)", "Analyze oxygen-hemoglobin dissociation curves"] },
+      "hotDrills": [{ "question": "Which liver macrophages clear bacteria and old red blood cells from hepatic portal blood?", "solution": "Kupffer cells." }]
+    },
+    {
+      "id": "B02", "division": "Division_B", "title": "Boomilever", "category": "Technology & Engineering",
+      "rules2027": { "impound": true, "eyeProtection": "Category B", "calculator": "Class II", "notesAllowed": "Construction Log (Required for bonus)", "timing": "06:00 Setup & Loading", "tiebreaker": "Lightest device mass" },
+      "khanAcademy": [{ "topic": "Physics: Torque & Static Equilibrium", "url": "https://www.khanacademy.org/science/physics/torque-angular-momentum" }],
+      "tiers": { "Tier I": ["Verify wall contact depth (15 cm vs 20 cm CD line)", "Calculate Load / Mass efficiency"], "Tier II": ["Grade balsa/basswood density for tension vs compression", "Reinforce distal loading block"], "Tier III": ["Hold full 15,000 g + 5,000 g Contact Depth bonus", "Eliminate Euler buckling in compression members"] },
+      "hotDrills": [{ "question": "Boomilever A weighs 11.2 g and holds 14,200 g on the 15 cm line. Boomilever B weighs 13.5 g and holds 15,000 g on the 20 cm Contact Depth bonus line (+5,000 g). Which wins?", "solution": "A = 14,200 / 11.2 = 1,267.86. B = (15,000 + 5,000) / 13.5 = 1,481.48. Boomilever B wins." }]
+    },
+    {
+      "id": "B03", "division": "Division_B", "title": "Botany", "category": "Life, Personal & Social Science",
+      "rules2027": { "impound": false, "eyeProtection": "None", "calculator": "Class II", "notesAllowed": "1 Sheet (8.5x11 both sides)", "timing": "50:00 Station Exam", "tiebreaker": "Preselected questions" },
+      "khanAcademy": [{ "topic": "Biology: Photosynthesis & Plant Structure", "url": "https://www.khanacademy.org/science/biology/photosynthesis-in-plants" }],
+      "tiers": { "Tier I": ["Compare monocot vs dicot roots, stems, and leaves", "Trace xylem and phloem transport"], "Tier II": ["Compare light-dependent reactions and Calvin cycle", "Identify plant nutrient deficiencies"], "Tier III": ["Analyze C3, C4, and CAM adaptations", "Identify plant pathogens and GMO traits"] },
+      "hotDrills": [{ "question": "A plant shows interveinal chlorosis (yellowing between green veins) starting on its older lower leaves. Which mobile nutrient is deficient?", "solution": "Magnesium (Mg), which is central to chlorophyll and mobile from older to newer leaves." }]
+    },
+    {
+      "id": "B04", "division": "Division_B", "title": "Circuit Lab", "category": "Physical Science & Chemistry",
+      "rules2027": { "impound": false, "eyeProtection": "None", "calculator": "Class III", "notesAllowed": "1 Binder", "timing": "50:00 Theory + Hands-On Lab", "tiebreaker": "Preselected questions" },
+      "khanAcademy": [{ "topic": "Electrical Engineering: Circuit Analysis", "url": "https://www.khanacademy.org/science/electrical-engineering/ee-circuit-analysis-topic" }],
+      "tiers": { "Tier I": ["Apply Ohm's Law (V = IR) and series/parallel resistor rules", "Read resistor color bands and multimeters"], "Tier II": ["Solve Kirchhoff's Voltage and Current Laws (KVL/KCL)", "Analyze RC time constants and LEDs"], "Tier III": ["Solve Wheatstone bridges, operational amplifiers, and logic gates", "Build breadboard circuits under 10 minutes"] },
+      "hotDrills": [{ "question": "Two 12-ohm resistors in parallel are connected in series with a 4-ohm resistor across a 20 V battery. Find total current.", "solution": "Parallel = (12*12)/(12+12) = 6 ohms. Total R = 6 + 4 = 10 ohms. I = 20 V / 10 ohms = 2.0 A." }]
+    },
+    {
+      "id": "B05", "division": "Division_B", "title": "Codebusters", "category": "Inquiry & Nature of Science",
+      "rules2027": { "impound": false, "eyeProtection": "None", "calculator": "Class II", "notesAllowed": "None (Reference sheet provided)", "timing": "50:00 Exam (10:00 Timed Q1)", "tiebreaker": "Highest Timed Q1 score" },
+      "khanAcademy": [{ "topic": "Computing: Cryptography & Modular Arithmetic", "url": "https://www.khanacademy.org/computing/computer-science/cryptography" }],
+      "tiers": { "Tier I": ["Solve Aristocrats using ETAOIN frequencies", "Decode Caesar and Atbash ciphers"], "Tier II": ["Break Patristocrats and Affine ciphers", "Solve Timed Q1 in under 05:00"], "Tier III": ["Solve Spanish Xenocrypts and Hill 2x2 matrix ciphers", "Zero-error Q1 runs under 02:30"] },
+      "hotDrills": [{ "question": "Your team solves Timed Question 1 in 4 minutes 15 seconds (255 s) with 1 letter error. Calculate the exact Timed Bonus.", "solution": "Since errors <= 2, Bonus = 2 * (600 - 255) = 690 points." }]
+    },
+    {
+      "id": "B06", "division": "Division_B", "title": "Crime Busters", "category": "Physical Science & Chemistry",
+      "rules2027": { "impound": false, "eyeProtection": "Category C (Mandatory)", "calculator": "Class II", "notesAllowed": "1 Sheet (8.5x11 both sides)", "timing": "50:00 Lab Practical", "tiebreaker": "Part 3.g Analysis score" },
+      "khanAcademy": [{ "topic": "Chemistry: Solutions, Acids & Qualitative Analysis", "url": "https://www.khanacademy.org/science/chemistry" }],
+      "tiers": { "Tier I": ["Identify all 13 solids, 6 metals, and 6 liquids", "Classify PETE, HDPE, PVC, LDPE, PP, PS, PMMA plastics"], "Tier II": ["Differentiate human, dog, and cat hair plus natural/synthetic fibers", "Compute Rf values and blood spatter angles"], "Tier III": ["Identify 3-solid asterisked mixtures rapidly", "Write high-scoring 25% Crime Scene Analysis conclusions"] },
+      "hotDrills": [{ "question": "A plastic sinks in water (1.00 g/cm^3) and vegetable oil, floats in saturated NaCl (1.20 g/cm^3), and has a recycling code of 6. Identify it.", "solution": "Non-expanded Polystyrene (PS, code #6, density ~1.05 g/cm^3)." }]
+    },
+    {
+      "id": "B07", "division": "Division_B", "title": "Disease Detectives", "category": "Life, Personal & Social Science",
+      "rules2027": { "impound": false, "eyeProtection": "None", "calculator": "Class II", "notesAllowed": "1 Sheet (8.5x11 both sides)", "timing": "50:00 Exam", "tiebreaker": "Preselected questions" },
+      "khanAcademy": [{ "topic": "Statistics: Study Design & Probability", "url": "https://www.khanacademy.org/math/statistics-probability/designing-studies" }],
+      "tiers": { "Tier I": ["Execute CDC 10 Steps of an Outbreak Investigation", "Distinguish agent, host, and environment triad"], "Tier II": ["Build 2x2 tables and compute Attack Rate, Relative Risk (RR), and Odds Ratio (OR)", "Interpret epi curves"], "Tier III": ["Calculate vaccine efficacy (VE) and herd immunity thresholds", "Identify bias and confounding variables"] },
+      "hotDrills": [{ "question": "In a cohort study, 40 of 100 people who ate potato salad got sick, versus 5 of 100 who did not. Calculate Relative Risk.", "solution": "Attack rate exposed = 40/100 = 0.40; unexposed = 5/100 = 0.05. RR = 0.40 / 0.05 = 8.0." }]
+    },
+    {
+      "id": "B08", "division": "Division_B", "title": "Dynamic Planet", "category": "Earth & Space Science",
+      "rules2027": { "impound": false, "eyeProtection": "None", "calculator": "Class II", "notesAllowed": "1 Binder", "timing": "50:00 Exam", "tiebreaker": "Preselected questions" },
+      "khanAcademy": [{ "topic": "Earth Science: Water Cycle & Hydrology", "url": "https://www.khanacademy.org/science/biology/ecology/biogeochemical-cycles" }],
+      "tiers": { "Tier I": ["Map hydrologic cycle fluxes and drainage basin divides", "Determine Strahler stream order"], "Tier II": ["Calculate stream sinuosity and discharge (Q = A * v)", "Identify meandering vs braided fluvial landforms"], "Tier III": ["Analyze Darcy's Law groundwater flow and karst aquifers", "Interpret hydrographs and flood recurrence intervals"] },
+      "hotDrills": [{ "question": "A river channel has a curved length of 15 km over a straight-line valley length of 10 km. Calculate its sinuosity.", "solution": "Sinuosity = 15 km / 10 km = 1.5 (classified as meandering)." }]
+    },
+    {
+      "id": "B09", "division": "Division_B", "title": "Elastic Launched Glider", "category": "Technology & Engineering",
+      "rules2027": { "impound": false, "eyeProtection": "Category B", "calculator": "Class II", "notesAllowed": "Flight Log", "timing": "05:00 Flight Window", "tiebreaker": "Best single flight time" },
+      "khanAcademy": [{ "topic": "Physics: Aerodynamics & Energy", "url": "https://www.khanacademy.org/science/physics/work-and-energy" }],
+      "tiers": { "Tier I": ["Build lightweight balsa glider within span/mass limits", "Log 10+ test flights with launch angles"], "Tier II": ["Trim wing incidence and rudder for smooth circular glide", "Transition cleanly from vertical climb to flat glide"], "Tier III": ["Achieve 20+ second indoor gym flights", "Tune rubber launch loop tension for ceiling clearance"] },
+      "hotDrills": [{ "question": "Your glider climbs steeply, stalls at apogee, and dives sharply. What trim adjustment fixes this?", "solution": "Add a tiny amount of nose clay or reduce positive stabilizer incidence to prevent stalling at apogee." }]
+    },
+    {
+      "id": "B10", "division": "Division_B", "title": "Experimental Design", "category": "Inquiry & Nature of Science",
+      "rules2027": { "impound": false, "eyeProtection": "Category C", "calculator": "Class II", "notesAllowed": "None", "timing": "50:00 Lab & Report", "tiebreaker": "Analysis & Conclusion rubric" },
+      "khanAcademy": [{ "topic": "Statistics: Summarizing Quantitative Data", "url": "https://www.khanacademy.org/math/statistics-probability/summarizing-quantitative-data" }],
+      "tiers": { "Tier I": ["Define IV, DV, constants, and control group clearly", "Write testable If/Then/Because hypotheses"], "Tier II": ["Run 3+ trials per IV level and compute mean, median, mode, range", "Plot properly labeled graphs"], "Tier III": ["Calculate standard deviation and percent error", "Write thorough experimental error and CER conclusions"] },
+      "hotDrills": [{ "question": "Why must you hold all variables except the independent variable constant?", "solution": "To ensure that observed changes in the dependent variable are caused solely by the independent variable, preserving internal validity." }]
+    },
+    {
+      "id": "B11", "division": "Division_B", "title": "Food Science", "category": "Physical Science & Chemistry",
+      "rules2027": { "impound": false, "eyeProtection": "Category C", "calculator": "Class II", "notesAllowed": "1 Binder", "timing": "50:00 Exam & Lab", "tiebreaker": "Preselected questions" },
+      "khanAcademy": [{ "topic": "Biology: Macromolecules", "url": "https://www.khanacademy.org/science/biology/macromolecules" }],
+      "tiers": { "Tier I": ["Identify carbohydrates, lipids, and proteins", "Perform Benedict's, Biuret, and Sudan IV tests"], "Tier II": ["Explain Maillard browning, caramelization, and leavening", "Calculate caloric energy from macros"], "Tier III": ["Analyze emulsions, colloids, and water activity (aw)", "Perform food titration and Brix refractometry"] },
+      "hotDrills": [{ "question": "Calculate the total kilocalories in a snack containing 12 g protein, 20 g carbohydrate, and 8 g fat.", "solution": "(12 * 4) + (20 * 4) + (8 * 9) = 48 + 80 + 72 = 200 kcal." }]
+    },
+    {
+      "id": "B12", "division": "Division_B", "title": "Heredity", "category": "Life, Personal & Social Science",
+      "rules2027": { "impound": false, "eyeProtection": "None", "calculator": "Class II", "notesAllowed": "1 Sheet (8.5x11 both sides)", "timing": "50:00 Exam", "tiebreaker": "Preselected questions" },
+      "khanAcademy": [{ "topic": "Biology: Classical & Molecular Genetics", "url": "https://www.khanacademy.org/science/biology/classical-genetics" }],
+      "tiers": { "Tier I": ["Solve monohybrid and dihybrid Punnett squares", "Compare mitosis vs meiosis"], "Tier II": ["Analyze pedigrees (autosomal vs X-linked)", "Solve incomplete dominance and codominance (ABO blood)"], "Tier III": ["Perform Chi-square (X^2) goodness-of-fit tests", "Trace transcription, translation, and operon gene regulation"] },
+      "hotDrills": [{ "question": "A mother with Type A blood (IAi) and a father with Type B blood (IBi) have a child. What is the probability the child has Type O blood?", "solution": "25% (1/4), from inheriting i from both parents (ii)." }]
+    },
+    {
+      "id": "B13", "division": "Division_B", "title": "Hovercraft", "category": "Technology & Engineering",
+      "rules2027": { "impound": true, "eyeProtection": "Category B", "calculator": "Class II", "notesAllowed": "1 Binder", "timing": "08:00 Testing + 25:00 Exam", "tiebreaker": "Combined build + exam score" },
+      "khanAcademy": [{ "topic": "Physics: Fluids, Pressure & Kinematics", "url": "https://www.khanacademy.org/science/physics/fluids" }],
+      "tiers": { "Tier I": ["Verify hovercraft levitates without touching track rails", "Solve basic kinematics (v = d/t, F = ma)"], "Tier II": ["Calibrate thrust motor PWM for 6–18 s target times", "Carry up to 1,000 g of pennies/nickels"], "Tier III": ["Hit exact target time within 0.1 s with full mass bonus", "Master Bernoulli's principle and skirt pressure calculations"] },
+      "hotDrills": [{ "question": "Your hovercraft crosses the finish line in 11.8 s when the Target Time is 12.0 s, carrying 1,000 g. How close is your Time Score to max?", "solution": "Error is only 0.2 s (1.67%), earning nearly full Time Score plus full Mass Score." }]
+    },
+    {
+      "id": "B14", "division": "Division_B", "title": "Meteorology", "category": "Earth & Space Science",
+      "rules2027": { "impound": false, "eyeProtection": "None", "calculator": "Class II", "notesAllowed": "1 Sheet (8.5x11 both sides)", "timing": "50:00 Exam", "tiebreaker": "Preselected questions" },
+      "khanAcademy": [{ "topic": "Earth Science: Atmosphere & Climate", "url": "https://www.khanacademy.org/science/middle-school-earth-and-space-science" }],
+      "tiers": { "Tier I": ["Label troposphere, stratosphere, mesosphere, thermosphere", "Explain Coriolis effect and global wind belts"], "Tier II": ["Calculate relative humidity and dew point", "Analyze severe thunderstorms, tornadoes, and hurricanes"], "Tier III": ["Interpret Skew-T log-P diagrams and upper-air 500 mb charts", "Analyze ENSO (El Nino / La Nina) teleconnections"] },
+      "hotDrills": [{ "question": "Why do low-pressure cyclones rotate counterclockwise in the Northern Hemisphere?", "solution": "Air flows inward toward low pressure and is deflected to the right by the Coriolis force, creating counterclockwise rotation." }]
+    },
+    {
+      "id": "B15", "division": "Division_B", "title": "Ping Pong Parachute", "category": "Technology & Engineering",
+      "rules2027": { "impound": false, "eyeProtection": "Category B", "calculator": "Class II", "notesAllowed": "Flight Log", "timing": "05:00 Launch Window", "tiebreaker": "Best single aloft duration" },
+      "khanAcademy": [{ "topic": "Physics: Drag & Terminal Velocity", "url": "https://www.khanacademy.org/science/physics/forces-newtons-laws" }],
+      "tiers": { "Tier I": ["Build unmodified 1L bottle rocket with external parachute payload", "Log 10+ indoor launches"], "Tier II": ["Prevent shroud-line tangling using talcum powder and Z-folds", "Optimize spill hole size"], "Tier III": ["Maximize canopy diameter for ultra-low terminal velocity", "Achieve 25+ second indoor gym descent"] },
+      "hotDrills": [{ "question": "How does a small apex spill hole improve parachute duration?", "solution": "It vents trapped air steadily, preventing violent swinging/oscillation that otherwise causes the canopy to spill air and drop faster." }]
+    },
+    {
+      "id": "B16", "division": "Division_B", "title": "Remote Sensing", "category": "Earth & Space Science",
+      "rules2027": { "impound": false, "eyeProtection": "None", "calculator": "Class II", "notesAllowed": "1 Binder", "timing": "50:00 Exam", "tiebreaker": "Preselected questions" },
+      "khanAcademy": [{ "topic": "Physics: Light & Electromagnetic Radiation", "url": "https://www.khanacademy.org/science/physics/light-waves" }],
+      "tiers": { "Tier I": ["Distinguish passive vs active sensors (LiDAR, RADAR)", "Interpret true-color vs false-color infrared imagery"], "Tier II": ["Calculate NDVI = (NIR - Red) / (NIR + Red)", "Compute spatial resolution and scale"], "Tier III": ["Analyze Stefan-Boltzmann and Wien's displacement radiative transfer", "Interpret Landsat/Sentinel multispectral bands"] },
+      "hotDrills": [{ "question": "A forest pixel has NIR reflectance = 0.70 and Red reflectance = 0.10. Calculate NDVI.", "solution": "NDVI = (0.70 - 0.10) / (0.70 + 0.10) = 0.60 / 0.80 = 0.75 (dense healthy vegetation)." }]
+    },
+    {
+      "id": "B17", "division": "Division_B", "title": "Rocks and Minerals", "category": "Earth & Space Science",
+      "rules2027": { "impound": false, "eyeProtection": "None", "calculator": "None", "notesAllowed": "1 Binder", "timing": "50:00 Station Exam", "tiebreaker": "Preselected stations" },
+      "khanAcademy": [{ "topic": "Earth Science: Plate Tectonics & Rock Cycle", "url": "https://www.khanacademy.org/science/cosmology-and-astronomy/earth-history-topic" }],
+      "tiers": { "Tier I": ["Identify all 2027 National Rocks & Minerals list specimens", "Master Bowen's Reaction Series"], "Tier II": ["Determine chemical formulas and crystal systems", "Match metamorphic facies to parent protoliths"], "Tier III": ["Identify specimens without opening the binder", "Analyze phase diagrams and economic ore uses"] },
+      "hotDrills": [{ "question": "What is the metamorphic equivalent of limestone, and what acid reaction confirms it?", "solution": "Marble; it effervesces (fizzes) vigorously with dilute HCl because it is composed of calcite (CaCO3)." }]
+    },
+    {
+      "id": "B18", "division": "Division_B", "title": "Roller Coaster", "category": "Technology & Engineering",
+      "rules2027": { "impound": true, "eyeProtection": "Category B", "calculator": "Class II", "notesAllowed": "1 Binder", "timing": "08:00 Testing Window", "tiebreaker": "Closest to target time" },
+      "khanAcademy": [{ "topic": "Physics: Conservation of Energy", "url": "https://www.khanacademy.org/science/physics/work-and-energy" }],
+      "tiers": { "Tier I": ["Build self-supporting track within size limits", "Ensure sphere reaches finish cleanly"], "Tier II": ["Incorporate vertical loops and gaps for bonus points", "Tune braking zones to hit target time"], "Tier III": ["Use v_min = sqrt(5gR) to minimize loop friction loss", "Hit exact target time within 0.2 seconds"] },
+      "hotDrills": [{ "question": "For a vertical circular loop of radius R = 0.20 m, what is the theoretical minimum entry height h above the loop bottom?", "solution": "h_min = 2.5 * R = 2.5 * 0.20 m = 0.50 m (plus extra height to overcome track rolling friction)." }]
+    },
+    {
+      "id": "B19", "division": "Division_B", "title": "Scrambler", "category": "Technology & Engineering",
+      "rules2027": { "impound": true, "eyeProtection": "Category B", "calculator": "Class II", "notesAllowed": "Practice Log", "timing": "08:00 Run Window", "tiebreaker": "Fastest undamaged run" },
+      "khanAcademy": [{ "topic": "Physics: Rotational Motion & Energy", "url": "https://www.khanacademy.org/science/physics/torque-angular-momentum" }],
+      "tiers": { "Tier I": ["Mount Grade A uncooked egg securely on front bumper", "Verify falling-mass launcher dimensions"], "Tier II": ["Calibrate wing-nut threaded axle braking stop", "Achieve consistent straight-line tracking"], "Tier III": ["Stop within 1 cm of terminal wall barrier without cracking egg", "Run full track under 2.5 seconds"] },
+      "hotDrills": [{ "question": "Your axle has 20 threads per inch and wheel circumference is 25 cm. How many turns stop the cart at 8.00 meters?", "solution": "800 cm / 25 cm = 32 wheel rotations = 32 turns of the wing nut." }]
+    },
+    {
+      "id": "B20", "division": "Division_B", "title": "Solar System", "category": "Earth & Space Science",
+      "rules2027": { "impound": false, "eyeProtection": "None", "calculator": "Class II", "notesAllowed": "2 Sheets (8.5x11 both sides)", "timing": "50:00 Exam", "tiebreaker": "Preselected questions" },
+      "khanAcademy": [{ "topic": "Cosmology & Astronomy: Solar System", "url": "https://www.khanacademy.org/science/cosmology-and-astronomy" }],
+      "tiers": { "Tier I": ["Compare terrestrial vs jovian planets, moons, and dwarf planets", "Apply Kepler's 3 Laws"], "Tier II": ["Use P^2 = a^3 for orbital period/semi-major axis calculations", "Identify spacecraft missions"], "Tier III": ["Analyze exoplanet transit light curves and radial velocity", "Calculate escape velocity and Hill spheres"] },
+      "hotDrills": [{ "question": "An asteroid orbits the Sun at a semi-major axis of a = 4 AU. Calculate its orbital period in Earth years.", "solution": "P^2 = a^3 = 4^3 = 64 -> P = sqrt(64) = 8 Earth years." }]
+    },
+    {
+      "id": "B21", "division": "Division_B", "title": "Thermodynamics", "category": "Physical Science & Chemistry",
+      "rules2027": { "impound": true, "eyeProtection": "Category C", "calculator": "Class III", "notesAllowed": "1 Binder", "timing": "25:00 Device + 25:00 Exam", "tiebreaker": "Exam score" },
+      "khanAcademy": [{ "topic": "Physics: Thermodynamics", "url": "https://www.khanacademy.org/science/physics/thermodynamics" }],
+      "tiers": { "Tier I": ["Convert Celsius, Kelvin, and Fahrenheit", "Use Q = m * c * delta_T"], "Tier II": ["Build insulated device minimizing conduction, convection, radiation", "Predict final water temperature"], "Tier III": ["Apply First & Second Laws of Thermodynamics and Carnot efficiency", "Minimize cooling curve error under 0.5 C"] },
+      "hotDrills": [{ "question": "How much heat is required to raise 200 g of water (c = 4.184 J/g C) from 25 C to 75 C?", "solution": "Q = 200 * 4.184 * 50 = 41,840 J (41.84 kJ)." }]
+    },
+    {
+      "id": "B22", "division": "Division_B", "title": "Water Quality", "category": "Life, Personal & Social Science",
+      "rules2027": { "impound": false, "eyeProtection": "Category C", "calculator": "Class II", "notesAllowed": "1 Sheet + Homemade Salinometer", "timing": "50:00 Station Exam", "tiebreaker": "Preselected questions" },
+      "khanAcademy": [{ "topic": "Biology: Aquatic Ecology & Nutrient Cycles", "url": "https://www.khanacademy.org/science/biology/ecology" }],
+      "tiers": { "Tier I": ["Calibrate homemade salinometer across 0%–10% NaCl", "Identify freshwater indicator macroinvertebrates"], "Tier II": ["Trace nitrogen and phosphorus cycles", "Calculate Water Quality Index (WQI) weighted scores"], "Tier III": ["Analyze BOD (Biochemical Oxygen Demand) and thermal pollution", "Measure unknown salinity within 0.2%"] },
+      "hotDrills": [{ "question": "Why does raw sewage runoff cause fish kills even when the sewage itself is non-toxic?", "solution": "Aerobic bacteria decompose the organic waste, consuming dissolved oxygen (high BOD) and suffocating fish." }]
+    },
+    {
+      "id": "B23", "division": "Division_B", "title": "Write It Do It (Div B)", "category": "Inquiry & Nature of Science",
+      "rules2027": { "impound": false, "eyeProtection": "None", "calculator": "None", "notesAllowed": "None", "timing": "25:00 Writer / 20:00 Doer", "tiebreaker": "Shortest Doer time" },
+      "youtubePlaylistId": "PLGhVycLmAwsN0hgDd22jBBiTVwsVHQIw_",
+      "episodes": [
+        { "title": "1.1 Introduction & Basic Rules", "timestamp": "0:00" },
+        { "title": "1.2 General Strategies", "timestamp": "4:15" }
+      ],
+      "khanAcademy": [{ "topic": "Geometry: 3D Transformations", "url": "https://www.khanacademy.org/math/geometry/hs-geo-transformations" }],
+      "tiers": { "Tier I": ["Ban all symbols, sketches, and arrows", "Establish shared part-naming dictionary"], "Tier II": ["Use clock-face + elevation angles", "Build 25-piece models under 25:00"], "Tier III": ["Master nested sub-assemblies and asymmetric twists", "Score 95%+ on 5-point rubric"] },
+      "hotDrills": [{ "question": "What are the 5 grading criteria scored per piece in Write It, Do It?", "solution": "1. Correct piece/size, 2. Correct color, 3. Correct location, 4. Correct orientation, 5. Correct connection." }]
+    },
+    {
+      "id": "B24", "division": "Division_B", "title": "Code Craze (Trial)", "category": "Inquiry & Nature of Science",
+      "rules2027": { "impound": false, "eyeProtection": "None", "calculator": "None", "notesAllowed": "1 Sheet", "timing": "50:00 Coding Challenge", "tiebreaker": "Test case pass count" },
+      "khanAcademy": [{ "topic": "Computing: Intro to Python & Algorithms", "url": "https://www.khanacademy.org/computing/computer-science" }],
+      "tiers": { "Tier I": ["Trace loops, arrays/lists, and string manipulation", "Write clean functions"], "Tier II": ["Solve sorting, searching, and recursion problems", "Handle edge cases"], "Tier III": ["Optimize time complexity O(n log n) vs O(n^2)", "Pass 100% of hidden test cases"] },
+      "hotDrills": [{ "question": "How many comparisons does binary search take at most on a sorted list of 1,024 items?", "solution": "log2(1024) = 10 comparisons." }]
+    },
+    {
+      "id": "B25", "division": "Division_B", "title": "Hydraulics (Trial)", "category": "Technology & Engineering",
+      "rules2027": { "impound": true, "eyeProtection": "Category B", "calculator": "Class II", "notesAllowed": "Design Log", "timing": "06:00 Task Run", "tiebreaker": "Task completion time" },
+      "khanAcademy": [{ "topic": "Physics: Pascal's Principle & Hydraulics", "url": "https://www.khanacademy.org/science/physics/fluids" }],
+      "tiers": { "Tier I": ["Bleed all air bubbles from syringe lines", "Apply Pascal's Principle (F1/A1 = F2/A2)"], "Tier II": ["Combine small-bore master syringes with large-bore slave cylinders", "Build multi-axis robotic arm"], "Tier III": ["Lift and stack target blocks rapidly without leaks", "Calculate mechanical advantage and stroke loss"] },
+      "hotDrills": [{ "question": "A 10 N force pushes a piston of area 2 cm^2. What output force is produced by a slave piston of area 10 cm^2?", "solution": "F2 = F1 * (A2 / A1) = 10 N * (10 / 2) = 50 N." }]
+    },
+    {
+      "id": "B26", "division": "Division_B", "title": "Protein Builders (Trial)", "category": "Life, Personal & Social Science",
+      "rules2027": { "impound": true, "eyeProtection": "None", "calculator": "None", "notesAllowed": "1 Sheet", "timing": "50:00 Pre-Build + On-Site Modeling", "tiebreaker": "Exam score" },
+      "khanAcademy": [{ "topic": "Biology: Proteins & Amino Acids", "url": "https://www.khanacademy.org/science/biology/macromolecules/proteins-and-amino-acids" }],
+      "tiers": { "Tier I": ["Distinguish primary, secondary (alpha helix/beta sheet), tertiary, and quaternary structure", "Classify hydrophobic vs hydrophilic R-groups"], "Tier II": ["Fold toober models accurately around active sites", "Use Jmol/Mol* visualization commands"], "Tier III": ["Explain how point mutations disrupt disulfide bridges and function", "Score 100% on on-site folding challenge"] },
+      "hotDrills": [{ "question": "Where do nonpolar (hydrophobic) amino acid side chains fold in an aqueous cytoplasmic protein?", "solution": "Toward the interior core of the protein, away from surrounding water molecules." }]
+    }
+  ]
+}
